@@ -24,7 +24,7 @@ Project Setup
 
 ## Developer
 
-**Name:** GOWTHAM
+**Name:** D GOWTHAM
 
 **Development Branch:** `D-GOWTHAM`
 
