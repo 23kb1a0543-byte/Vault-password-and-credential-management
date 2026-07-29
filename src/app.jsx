@@ -2,7 +2,6 @@ import { Routes, Route, Navigate } from "react-router-dom";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Vault from "./pages/Vault";
-import "./App.css";
 
 export default function App() {
   return (
